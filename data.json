@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T12:56:17.039Z",
+  "generatedAt": "2026-12-01T05:30:35.876Z",
   "windowDays": 56,
   "groupingNote": "Metrics are grouped by real Jira project (no Pod/DM field exists yet). Update PROJECTS + grouping in fetch-jira-data.js once Pods/DMs are tracked in Jira.",
   "projects": [
@@ -72,9 +72,9 @@
       "aiLeverageRatePct": null,
       "weekly": [
         {
-          "label": "Oct 5–Oct 12",
-          "weekStart": "2026-10-05T12:56:12.488Z",
-          "weekEnd": "2026-10-12T12:56:12.488Z",
+          "label": "Oct 6–Oct 13",
+          "weekStart": "2026-10-06T05:30:31.455Z",
+          "weekEnd": "2026-10-13T05:30:31.455Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -85,9 +85,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 12–Oct 19",
-          "weekStart": "2026-10-12T12:56:12.488Z",
-          "weekEnd": "2026-10-19T12:56:12.488Z",
+          "label": "Oct 13–Oct 20",
+          "weekStart": "2026-10-13T05:30:31.455Z",
+          "weekEnd": "2026-10-20T05:30:31.455Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -98,9 +98,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 19–Oct 26",
-          "weekStart": "2026-10-19T12:56:12.488Z",
-          "weekEnd": "2026-10-26T12:56:12.488Z",
+          "label": "Oct 20–Oct 27",
+          "weekStart": "2026-10-20T05:30:31.455Z",
+          "weekEnd": "2026-10-27T05:30:31.455Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -111,9 +111,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 26–Nov 2",
-          "weekStart": "2026-10-26T12:56:12.488Z",
-          "weekEnd": "2026-11-02T12:56:12.488Z",
+          "label": "Oct 27–Nov 3",
+          "weekStart": "2026-10-27T05:30:31.455Z",
+          "weekEnd": "2026-11-03T05:30:31.455Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -124,9 +124,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 2–Nov 9",
-          "weekStart": "2026-11-02T12:56:12.488Z",
-          "weekEnd": "2026-11-09T12:56:12.488Z",
+          "label": "Nov 3–Nov 10",
+          "weekStart": "2026-11-03T05:30:31.455Z",
+          "weekEnd": "2026-11-10T05:30:31.455Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -137,9 +137,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 9–Nov 16",
-          "weekStart": "2026-11-09T12:56:12.488Z",
-          "weekEnd": "2026-11-16T12:56:12.488Z",
+          "label": "Nov 10–Nov 17",
+          "weekStart": "2026-11-10T05:30:31.455Z",
+          "weekEnd": "2026-11-17T05:30:31.455Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -150,9 +150,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 16–Nov 23",
-          "weekStart": "2026-11-16T12:56:12.488Z",
-          "weekEnd": "2026-11-23T12:56:12.488Z",
+          "label": "Nov 17–Nov 24",
+          "weekStart": "2026-11-17T05:30:31.455Z",
+          "weekEnd": "2026-11-24T05:30:31.455Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -163,9 +163,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 23–Nov 30",
-          "weekStart": "2026-11-23T12:56:12.488Z",
-          "weekEnd": "2026-11-30T12:56:12.488Z",
+          "label": "Nov 24–Dec 1",
+          "weekStart": "2026-11-24T05:30:31.455Z",
+          "weekEnd": "2026-12-01T05:30:31.455Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -246,9 +246,9 @@
       "aiLeverageRatePct": null,
       "weekly": [
         {
-          "label": "Oct 5–Oct 12",
-          "weekStart": "2026-10-05T12:56:13.047Z",
-          "weekEnd": "2026-10-12T12:56:13.047Z",
+          "label": "Oct 6–Oct 13",
+          "weekStart": "2026-10-06T05:30:32.088Z",
+          "weekEnd": "2026-10-13T05:30:32.088Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -259,9 +259,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 12–Oct 19",
-          "weekStart": "2026-10-12T12:56:13.047Z",
-          "weekEnd": "2026-10-19T12:56:13.047Z",
+          "label": "Oct 13–Oct 20",
+          "weekStart": "2026-10-13T05:30:32.088Z",
+          "weekEnd": "2026-10-20T05:30:32.088Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -272,9 +272,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 19–Oct 26",
-          "weekStart": "2026-10-19T12:56:13.047Z",
-          "weekEnd": "2026-10-26T12:56:13.047Z",
+          "label": "Oct 20–Oct 27",
+          "weekStart": "2026-10-20T05:30:32.088Z",
+          "weekEnd": "2026-10-27T05:30:32.088Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -285,9 +285,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 26–Nov 2",
-          "weekStart": "2026-10-26T12:56:13.047Z",
-          "weekEnd": "2026-11-02T12:56:13.047Z",
+          "label": "Oct 27–Nov 3",
+          "weekStart": "2026-10-27T05:30:32.088Z",
+          "weekEnd": "2026-11-03T05:30:32.088Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -298,9 +298,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 2–Nov 9",
-          "weekStart": "2026-11-02T12:56:13.047Z",
-          "weekEnd": "2026-11-09T12:56:13.047Z",
+          "label": "Nov 3–Nov 10",
+          "weekStart": "2026-11-03T05:30:32.088Z",
+          "weekEnd": "2026-11-10T05:30:32.088Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -311,9 +311,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 9–Nov 16",
-          "weekStart": "2026-11-09T12:56:13.047Z",
-          "weekEnd": "2026-11-16T12:56:13.047Z",
+          "label": "Nov 10–Nov 17",
+          "weekStart": "2026-11-10T05:30:32.088Z",
+          "weekEnd": "2026-11-17T05:30:32.088Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -324,9 +324,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 16–Nov 23",
-          "weekStart": "2026-11-16T12:56:13.047Z",
-          "weekEnd": "2026-11-23T12:56:13.047Z",
+          "label": "Nov 17–Nov 24",
+          "weekStart": "2026-11-17T05:30:32.088Z",
+          "weekEnd": "2026-11-24T05:30:32.088Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -337,9 +337,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 23–Nov 30",
-          "weekStart": "2026-11-23T12:56:13.047Z",
-          "weekEnd": "2026-11-30T12:56:13.047Z",
+          "label": "Nov 24–Dec 1",
+          "weekStart": "2026-11-24T05:30:32.088Z",
+          "weekEnd": "2026-12-01T05:30:32.088Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -420,9 +420,9 @@
       "aiLeverageRatePct": null,
       "weekly": [
         {
-          "label": "Oct 5–Oct 12",
-          "weekStart": "2026-10-05T12:56:13.635Z",
-          "weekEnd": "2026-10-12T12:56:13.635Z",
+          "label": "Oct 6–Oct 13",
+          "weekStart": "2026-10-06T05:30:32.686Z",
+          "weekEnd": "2026-10-13T05:30:32.686Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -433,9 +433,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 12–Oct 19",
-          "weekStart": "2026-10-12T12:56:13.635Z",
-          "weekEnd": "2026-10-19T12:56:13.635Z",
+          "label": "Oct 13–Oct 20",
+          "weekStart": "2026-10-13T05:30:32.686Z",
+          "weekEnd": "2026-10-20T05:30:32.686Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -446,9 +446,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 19–Oct 26",
-          "weekStart": "2026-10-19T12:56:13.635Z",
-          "weekEnd": "2026-10-26T12:56:13.635Z",
+          "label": "Oct 20–Oct 27",
+          "weekStart": "2026-10-20T05:30:32.686Z",
+          "weekEnd": "2026-10-27T05:30:32.686Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -459,9 +459,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 26–Nov 2",
-          "weekStart": "2026-10-26T12:56:13.635Z",
-          "weekEnd": "2026-11-02T12:56:13.635Z",
+          "label": "Oct 27–Nov 3",
+          "weekStart": "2026-10-27T05:30:32.686Z",
+          "weekEnd": "2026-11-03T05:30:32.686Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -472,9 +472,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 2–Nov 9",
-          "weekStart": "2026-11-02T12:56:13.635Z",
-          "weekEnd": "2026-11-09T12:56:13.635Z",
+          "label": "Nov 3–Nov 10",
+          "weekStart": "2026-11-03T05:30:32.686Z",
+          "weekEnd": "2026-11-10T05:30:32.686Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -485,9 +485,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 9–Nov 16",
-          "weekStart": "2026-11-09T12:56:13.635Z",
-          "weekEnd": "2026-11-16T12:56:13.635Z",
+          "label": "Nov 10–Nov 17",
+          "weekStart": "2026-11-10T05:30:32.686Z",
+          "weekEnd": "2026-11-17T05:30:32.686Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -498,9 +498,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 16–Nov 23",
-          "weekStart": "2026-11-16T12:56:13.635Z",
-          "weekEnd": "2026-11-23T12:56:13.635Z",
+          "label": "Nov 17–Nov 24",
+          "weekStart": "2026-11-17T05:30:32.686Z",
+          "weekEnd": "2026-11-24T05:30:32.686Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -511,9 +511,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 23–Nov 30",
-          "weekStart": "2026-11-23T12:56:13.635Z",
-          "weekEnd": "2026-11-30T12:56:13.635Z",
+          "label": "Nov 24–Dec 1",
+          "weekStart": "2026-11-24T05:30:32.686Z",
+          "weekEnd": "2026-12-01T05:30:32.686Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -594,9 +594,9 @@
       "aiLeverageRatePct": null,
       "weekly": [
         {
-          "label": "Oct 5–Oct 12",
-          "weekStart": "2026-10-05T12:56:14.271Z",
-          "weekEnd": "2026-10-12T12:56:14.271Z",
+          "label": "Oct 6–Oct 13",
+          "weekStart": "2026-10-06T05:30:33.223Z",
+          "weekEnd": "2026-10-13T05:30:33.223Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -607,9 +607,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 12–Oct 19",
-          "weekStart": "2026-10-12T12:56:14.271Z",
-          "weekEnd": "2026-10-19T12:56:14.271Z",
+          "label": "Oct 13–Oct 20",
+          "weekStart": "2026-10-13T05:30:33.223Z",
+          "weekEnd": "2026-10-20T05:30:33.223Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -620,9 +620,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 19–Oct 26",
-          "weekStart": "2026-10-19T12:56:14.271Z",
-          "weekEnd": "2026-10-26T12:56:14.271Z",
+          "label": "Oct 20–Oct 27",
+          "weekStart": "2026-10-20T05:30:33.223Z",
+          "weekEnd": "2026-10-27T05:30:33.223Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -633,9 +633,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 26–Nov 2",
-          "weekStart": "2026-10-26T12:56:14.271Z",
-          "weekEnd": "2026-11-02T12:56:14.271Z",
+          "label": "Oct 27–Nov 3",
+          "weekStart": "2026-10-27T05:30:33.223Z",
+          "weekEnd": "2026-11-03T05:30:33.223Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -646,9 +646,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 2–Nov 9",
-          "weekStart": "2026-11-02T12:56:14.271Z",
-          "weekEnd": "2026-11-09T12:56:14.271Z",
+          "label": "Nov 3–Nov 10",
+          "weekStart": "2026-11-03T05:30:33.223Z",
+          "weekEnd": "2026-11-10T05:30:33.223Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -659,9 +659,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 9–Nov 16",
-          "weekStart": "2026-11-09T12:56:14.271Z",
-          "weekEnd": "2026-11-16T12:56:14.271Z",
+          "label": "Nov 10–Nov 17",
+          "weekStart": "2026-11-10T05:30:33.223Z",
+          "weekEnd": "2026-11-17T05:30:33.223Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -672,9 +672,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 16–Nov 23",
-          "weekStart": "2026-11-16T12:56:14.271Z",
-          "weekEnd": "2026-11-23T12:56:14.271Z",
+          "label": "Nov 17–Nov 24",
+          "weekStart": "2026-11-17T05:30:33.223Z",
+          "weekEnd": "2026-11-24T05:30:33.223Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -685,9 +685,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 23–Nov 30",
-          "weekStart": "2026-11-23T12:56:14.271Z",
-          "weekEnd": "2026-11-30T12:56:14.271Z",
+          "label": "Nov 24–Dec 1",
+          "weekStart": "2026-11-24T05:30:33.223Z",
+          "weekEnd": "2026-12-01T05:30:33.223Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -768,9 +768,9 @@
       "aiLeverageRatePct": null,
       "weekly": [
         {
-          "label": "Oct 5–Oct 12",
-          "weekStart": "2026-10-05T12:56:14.802Z",
-          "weekEnd": "2026-10-12T12:56:14.802Z",
+          "label": "Oct 6–Oct 13",
+          "weekStart": "2026-10-06T05:30:33.776Z",
+          "weekEnd": "2026-10-13T05:30:33.776Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -781,9 +781,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 12–Oct 19",
-          "weekStart": "2026-10-12T12:56:14.802Z",
-          "weekEnd": "2026-10-19T12:56:14.802Z",
+          "label": "Oct 13–Oct 20",
+          "weekStart": "2026-10-13T05:30:33.776Z",
+          "weekEnd": "2026-10-20T05:30:33.776Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -794,9 +794,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 19–Oct 26",
-          "weekStart": "2026-10-19T12:56:14.802Z",
-          "weekEnd": "2026-10-26T12:56:14.802Z",
+          "label": "Oct 20–Oct 27",
+          "weekStart": "2026-10-20T05:30:33.776Z",
+          "weekEnd": "2026-10-27T05:30:33.776Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -807,9 +807,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 26–Nov 2",
-          "weekStart": "2026-10-26T12:56:14.802Z",
-          "weekEnd": "2026-11-02T12:56:14.802Z",
+          "label": "Oct 27–Nov 3",
+          "weekStart": "2026-10-27T05:30:33.776Z",
+          "weekEnd": "2026-11-03T05:30:33.776Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -820,9 +820,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 2–Nov 9",
-          "weekStart": "2026-11-02T12:56:14.802Z",
-          "weekEnd": "2026-11-09T12:56:14.802Z",
+          "label": "Nov 3–Nov 10",
+          "weekStart": "2026-11-03T05:30:33.776Z",
+          "weekEnd": "2026-11-10T05:30:33.776Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -833,9 +833,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 9–Nov 16",
-          "weekStart": "2026-11-09T12:56:14.802Z",
-          "weekEnd": "2026-11-16T12:56:14.802Z",
+          "label": "Nov 10–Nov 17",
+          "weekStart": "2026-11-10T05:30:33.776Z",
+          "weekEnd": "2026-11-17T05:30:33.776Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -846,9 +846,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 16–Nov 23",
-          "weekStart": "2026-11-16T12:56:14.802Z",
-          "weekEnd": "2026-11-23T12:56:14.802Z",
+          "label": "Nov 17–Nov 24",
+          "weekStart": "2026-11-17T05:30:33.776Z",
+          "weekEnd": "2026-11-24T05:30:33.776Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -859,9 +859,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 23–Nov 30",
-          "weekStart": "2026-11-23T12:56:14.802Z",
-          "weekEnd": "2026-11-30T12:56:14.802Z",
+          "label": "Nov 24–Dec 1",
+          "weekStart": "2026-11-24T05:30:33.776Z",
+          "weekEnd": "2026-12-01T05:30:33.776Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -942,9 +942,9 @@
       "aiLeverageRatePct": null,
       "weekly": [
         {
-          "label": "Oct 5–Oct 12",
-          "weekStart": "2026-10-05T12:56:15.427Z",
-          "weekEnd": "2026-10-12T12:56:15.427Z",
+          "label": "Oct 6–Oct 13",
+          "weekStart": "2026-10-06T05:30:34.319Z",
+          "weekEnd": "2026-10-13T05:30:34.319Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -955,9 +955,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 12–Oct 19",
-          "weekStart": "2026-10-12T12:56:15.427Z",
-          "weekEnd": "2026-10-19T12:56:15.427Z",
+          "label": "Oct 13–Oct 20",
+          "weekStart": "2026-10-13T05:30:34.319Z",
+          "weekEnd": "2026-10-20T05:30:34.319Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -968,9 +968,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 19–Oct 26",
-          "weekStart": "2026-10-19T12:56:15.427Z",
-          "weekEnd": "2026-10-26T12:56:15.427Z",
+          "label": "Oct 20–Oct 27",
+          "weekStart": "2026-10-20T05:30:34.319Z",
+          "weekEnd": "2026-10-27T05:30:34.319Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -981,9 +981,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 26–Nov 2",
-          "weekStart": "2026-10-26T12:56:15.427Z",
-          "weekEnd": "2026-11-02T12:56:15.427Z",
+          "label": "Oct 27–Nov 3",
+          "weekStart": "2026-10-27T05:30:34.319Z",
+          "weekEnd": "2026-11-03T05:30:34.319Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -994,9 +994,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 2–Nov 9",
-          "weekStart": "2026-11-02T12:56:15.427Z",
-          "weekEnd": "2026-11-09T12:56:15.427Z",
+          "label": "Nov 3–Nov 10",
+          "weekStart": "2026-11-03T05:30:34.319Z",
+          "weekEnd": "2026-11-10T05:30:34.319Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1007,9 +1007,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 9–Nov 16",
-          "weekStart": "2026-11-09T12:56:15.427Z",
-          "weekEnd": "2026-11-16T12:56:15.427Z",
+          "label": "Nov 10–Nov 17",
+          "weekStart": "2026-11-10T05:30:34.319Z",
+          "weekEnd": "2026-11-17T05:30:34.319Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1020,9 +1020,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 16–Nov 23",
-          "weekStart": "2026-11-16T12:56:15.427Z",
-          "weekEnd": "2026-11-23T12:56:15.427Z",
+          "label": "Nov 17–Nov 24",
+          "weekStart": "2026-11-17T05:30:34.319Z",
+          "weekEnd": "2026-11-24T05:30:34.319Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1033,9 +1033,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 23–Nov 30",
-          "weekStart": "2026-11-23T12:56:15.427Z",
-          "weekEnd": "2026-11-30T12:56:15.427Z",
+          "label": "Nov 24–Dec 1",
+          "weekStart": "2026-11-24T05:30:34.319Z",
+          "weekEnd": "2026-12-01T05:30:34.319Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1116,9 +1116,9 @@
       "aiLeverageRatePct": null,
       "weekly": [
         {
-          "label": "Oct 5–Oct 12",
-          "weekStart": "2026-10-05T12:56:15.973Z",
-          "weekEnd": "2026-10-12T12:56:15.973Z",
+          "label": "Oct 6–Oct 13",
+          "weekStart": "2026-10-06T05:30:34.793Z",
+          "weekEnd": "2026-10-13T05:30:34.793Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1129,9 +1129,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 12–Oct 19",
-          "weekStart": "2026-10-12T12:56:15.973Z",
-          "weekEnd": "2026-10-19T12:56:15.973Z",
+          "label": "Oct 13–Oct 20",
+          "weekStart": "2026-10-13T05:30:34.793Z",
+          "weekEnd": "2026-10-20T05:30:34.793Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1142,9 +1142,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 19–Oct 26",
-          "weekStart": "2026-10-19T12:56:15.973Z",
-          "weekEnd": "2026-10-26T12:56:15.973Z",
+          "label": "Oct 20–Oct 27",
+          "weekStart": "2026-10-20T05:30:34.793Z",
+          "weekEnd": "2026-10-27T05:30:34.793Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1155,9 +1155,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 26–Nov 2",
-          "weekStart": "2026-10-26T12:56:15.973Z",
-          "weekEnd": "2026-11-02T12:56:15.973Z",
+          "label": "Oct 27–Nov 3",
+          "weekStart": "2026-10-27T05:30:34.793Z",
+          "weekEnd": "2026-11-03T05:30:34.793Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1168,9 +1168,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 2–Nov 9",
-          "weekStart": "2026-11-02T12:56:15.973Z",
-          "weekEnd": "2026-11-09T12:56:15.973Z",
+          "label": "Nov 3–Nov 10",
+          "weekStart": "2026-11-03T05:30:34.793Z",
+          "weekEnd": "2026-11-10T05:30:34.793Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1181,9 +1181,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 9–Nov 16",
-          "weekStart": "2026-11-09T12:56:15.973Z",
-          "weekEnd": "2026-11-16T12:56:15.973Z",
+          "label": "Nov 10–Nov 17",
+          "weekStart": "2026-11-10T05:30:34.793Z",
+          "weekEnd": "2026-11-17T05:30:34.793Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1194,9 +1194,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 16–Nov 23",
-          "weekStart": "2026-11-16T12:56:15.973Z",
-          "weekEnd": "2026-11-23T12:56:15.973Z",
+          "label": "Nov 17–Nov 24",
+          "weekStart": "2026-11-17T05:30:34.793Z",
+          "weekEnd": "2026-11-24T05:30:34.793Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1207,9 +1207,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 23–Nov 30",
-          "weekStart": "2026-11-23T12:56:15.973Z",
-          "weekEnd": "2026-11-30T12:56:15.973Z",
+          "label": "Nov 24–Dec 1",
+          "weekStart": "2026-11-24T05:30:34.793Z",
+          "weekEnd": "2026-12-01T05:30:34.793Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1290,9 +1290,9 @@
       "aiLeverageRatePct": null,
       "weekly": [
         {
-          "label": "Oct 5–Oct 12",
-          "weekStart": "2026-10-05T12:56:16.510Z",
-          "weekEnd": "2026-10-12T12:56:16.510Z",
+          "label": "Oct 6–Oct 13",
+          "weekStart": "2026-10-06T05:30:35.354Z",
+          "weekEnd": "2026-10-13T05:30:35.354Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1303,9 +1303,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 12–Oct 19",
-          "weekStart": "2026-10-12T12:56:16.510Z",
-          "weekEnd": "2026-10-19T12:56:16.510Z",
+          "label": "Oct 13–Oct 20",
+          "weekStart": "2026-10-13T05:30:35.354Z",
+          "weekEnd": "2026-10-20T05:30:35.354Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1316,9 +1316,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 19–Oct 26",
-          "weekStart": "2026-10-19T12:56:16.510Z",
-          "weekEnd": "2026-10-26T12:56:16.510Z",
+          "label": "Oct 20–Oct 27",
+          "weekStart": "2026-10-20T05:30:35.354Z",
+          "weekEnd": "2026-10-27T05:30:35.354Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1329,9 +1329,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Oct 26–Nov 2",
-          "weekStart": "2026-10-26T12:56:16.510Z",
-          "weekEnd": "2026-11-02T12:56:16.510Z",
+          "label": "Oct 27–Nov 3",
+          "weekStart": "2026-10-27T05:30:35.354Z",
+          "weekEnd": "2026-11-03T05:30:35.354Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1342,9 +1342,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 2–Nov 9",
-          "weekStart": "2026-11-02T12:56:16.510Z",
-          "weekEnd": "2026-11-09T12:56:16.510Z",
+          "label": "Nov 3–Nov 10",
+          "weekStart": "2026-11-03T05:30:35.354Z",
+          "weekEnd": "2026-11-10T05:30:35.354Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1355,9 +1355,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 9–Nov 16",
-          "weekStart": "2026-11-09T12:56:16.510Z",
-          "weekEnd": "2026-11-16T12:56:16.510Z",
+          "label": "Nov 10–Nov 17",
+          "weekStart": "2026-11-10T05:30:35.354Z",
+          "weekEnd": "2026-11-17T05:30:35.354Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1368,9 +1368,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 16–Nov 23",
-          "weekStart": "2026-11-16T12:56:16.510Z",
-          "weekEnd": "2026-11-23T12:56:16.510Z",
+          "label": "Nov 17–Nov 24",
+          "weekStart": "2026-11-17T05:30:35.354Z",
+          "weekEnd": "2026-11-24T05:30:35.354Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
@@ -1381,9 +1381,9 @@
           "aiLeverageRatePct": null
         },
         {
-          "label": "Nov 23–Nov 30",
-          "weekStart": "2026-11-23T12:56:16.510Z",
-          "weekEnd": "2026-11-30T12:56:16.510Z",
+          "label": "Nov 24–Dec 1",
+          "weekStart": "2026-11-24T05:30:35.354Z",
+          "weekEnd": "2026-12-01T05:30:35.354Z",
           "throughput": 0,
           "cycleTimeAvg": null,
           "leadTimeAvg": null,
